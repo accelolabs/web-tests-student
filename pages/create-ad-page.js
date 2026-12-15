@@ -32,6 +32,6 @@ export class CreateAdPage {
   }
 
   formError(field) {
-    return byMarker(this.page, `${field}-error`);
+    return byMarker(this.page, `${field}-error`).filter({ visible: true });
   }
 }

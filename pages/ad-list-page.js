@@ -21,6 +21,7 @@ export class AdListPage {
 
   async openFavorites() {
     await byMarker(this.page, 'favorites-link-guest').click();
+    await this.favoritesHeading.waitFor();
   }
 
   async openMyAds() {
